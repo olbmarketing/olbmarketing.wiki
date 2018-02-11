@@ -1,2 +1,3 @@
-Welcome to the olbmarketing wiki!
+Steps to create a new test 
 
+# DB setup 
