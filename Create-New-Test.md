@@ -2,14 +2,14 @@ Steps to create a new test
 
 
 ### figure out required fields 
--student_id
--test_date
--scaled_score
--percentile_rank
--literature_key_ideas_and_details
--literature_craft_and_structure
--informational_text_key_ideas_and_details
--language_vocabulary_acquisition_and_use
+- student_id
+- test_date
+- scaled_score
+- percentile_rank
+- literature_key_ideas_and_details
+- literature_craft_and_structure
+- informational_text_key_ideas_and_details
+- language_vocabulary_acquisition_and_use
 
 ### DB setup 
 
