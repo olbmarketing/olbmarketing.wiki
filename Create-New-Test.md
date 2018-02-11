@@ -18,3 +18,17 @@ Steps to create a new test
 
 #### migrate db 
 `rake db:migrate`
+
+### basic UI setup for test page 
+
+### edit controller test and make them run 
+
+### UI update for CURD 
+
+### Report Generation 
+
+#### create template 
+
+#### Create download report test 
+note that will need to setup routing 
+when routing shows that it goes to set_XXX_test before_action when it is not supposed to go there, make sure in routes.rb, the `resources XXX_test` goes after `get 'star_XXX_tests/download_report_docx'`
