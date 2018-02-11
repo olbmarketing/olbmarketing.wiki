@@ -1,5 +1,16 @@
 Steps to create a new test 
 
+
+### figure out required fields 
+-student_id
+-test_date
+-scaled_score
+-percentile_rank
+-literature_key_ideas_and_details
+-literature_craft_and_structure
+-informational_text_key_ideas_and_details
+-language_vocabulary_acquisition_and_use
+
 ### DB setup 
 
 `rails generate scaffold StarReadingTest student:belongs_to test_date:date scaled_score:integer percentile_rank:integer literature_key_ideas_and_details:integer literature_craft_and_structure:integer informational_text_key_ideas_and_details:integer language_vocabulary_acquisition_and_use:integer`
