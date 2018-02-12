@@ -39,3 +39,6 @@ when test error shows that it goes to `set_XXX_test` before_action when it is no
 
 #### make gender working 
 
+### heroku DB migrate
+`heroku login`
+`heroku run rake db:migrate`
