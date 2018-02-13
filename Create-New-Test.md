@@ -30,10 +30,12 @@ Steps to create a new test
 #### create template 
 
 #### Create download report test and make them run 
+
 note that will need to setup routing 
+
 when test error shows that it goes to `set_XXX_test` before_action when it is not supposed to go there, make sure in routes.rb, the `resources XXX_test` goes after `get 'star_XXX_tests/download_report_docx'`
 
-#### make main_doc variable text working 
+#### make main_doc variable texts working 
 
 #### make chart_doc working 
 
