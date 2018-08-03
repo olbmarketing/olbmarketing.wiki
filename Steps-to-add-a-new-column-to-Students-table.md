@@ -1,18 +1,11 @@
 Steps to add a new column to Students table
 
 
-### figure out required fields 
-- student_id
-- test_date
-- scaled_score
-- percentile_rank
-- literature_key_ideas_and_details
-- literature_craft_and_structure
-- informational_text_key_ideas_and_details
-- language_vocabulary_acquisition_and_use
-
 ### DB setup 
 
 ### Code change 
+- add column for student commit sample
+-- https://github.com/olbmarketing/olbmarketing/commit/dba0a9b1982ecc7c2b26fb290fa73ea94ddd8d65
 - add migration file 
 -- https://github.com/olbmarketing/olbmarketing/commit/2b680f47fc2b4c30439528193db6b2170b018687
+
