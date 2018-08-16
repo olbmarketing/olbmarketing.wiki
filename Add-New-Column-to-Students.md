@@ -9,3 +9,13 @@ Steps to add a new column to Students table
 - add migration file 
 -- https://github.com/olbmarketing/olbmarketing/commit/2b680f47fc2b4c30439528193db6b2170b018687
 
+### Step by Step 
+- understand columns to add 
+-- Reason for New or Return
+-- Toddler to TTT
+-- TTT to PS
+-- Reason: TTT to PS
+-- PS to PreK
+-- Reason: PS to PreK
+-- Reason: PreK to K
+- `rails generate migration add_columns_to_students `
