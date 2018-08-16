@@ -21,3 +21,7 @@ Steps to add a new column to Students table
 -- Reason: PS to PreK
 -- Reason: PreK to K
 - `rails generate migration add_columns_to_students `
+ - Item 1
+ - Item 2
+  - Sub Item 1
+  - Sub Item 2
