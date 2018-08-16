@@ -11,6 +11,8 @@ Steps to add a new column to Students table
 
 ### Step by Step 
 - understand columns to add 
+* Reason for New or Return
+* Toddler to TTT
 -- Reason for New or Return
 -- Toddler to TTT
 -- TTT to PS
