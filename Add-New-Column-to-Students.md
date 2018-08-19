@@ -54,3 +54,4 @@ end
 ```
 - Migrate Database Change 
   - `rake db:migrate`
+- Rearrange Column order in `students.rb`
