@@ -52,3 +52,5 @@ class AddReasonToStudents < ActiveRecord::Migration[5.0]
   end
 end
 ```
+- Migrate Database Change 
+  - `rake db:migrate`
