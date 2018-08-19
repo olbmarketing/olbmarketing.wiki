@@ -18,5 +18,13 @@ Steps to add a new column to Students table
   - PS to PreK
   - Reason: PS to PreK
   - Reason: PreK to K
+- check existing columns in schema.rb
 - come up with Database columns to add 
+  - reason_new_or_return
+  - toddler_to_ttt
+  - ttt_to_ps
+  - reason_ttt_to_ps
+  - ps_to_prek
+  - reason_ps_to_prek
+  - reason_prek_to_k
 - `rails generate migration add_columns_to_students `
