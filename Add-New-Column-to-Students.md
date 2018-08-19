@@ -28,4 +28,27 @@ Steps to add a new column to Students table
   - reason_ps_to_prek:string
   - reason_prek_to_k:string
 - Generate migration file:
-  - `rails generate migration add_reasons_to_students reason_new_or_return:string toddler_to_ttt:string ttt_to_ps:string reason_ttt_to_ps:string ps_to_prek:string reason_ps_to_prek:string reason_prek_to_k:string`
+  - `rails generate migration add_reasons_to_students dummy:string `
+- Update generated migration file (db/migrate/20180819221457_add_reasons_to_students.rb): 
+`
+class AddReasonToStudents < ActiveRecord::Migration[5.0]
+  def up
+    add_column :students, :reason_new_or_return , :string
+    add_column :students, :toddler_to_ttt , :string
+    add_column :students, :ttt_to_ps , :string
+    add_column :students, :reason_ttt_to_ps , :string
+    add_column :students, :ps_to_prek , :string
+    add_column :students, :reason_ps_to_prek , :string
+    add_column :students, :reason_prek_to_k , :string
+  end
+  def down
+    remove_column :students, :reason_new_or_return , :string
+    remove_column :students, :toddler_to_ttt , :string
+    remove_column :students, :ttt_to_ps , :string
+    remove_column :students, :reason_ttt_to_ps , :string
+    remove_column :students, :ps_to_prek , :string
+    remove_column :students, :reason_ps_to_prek , :string
+    remove_column :students, :reason_prek_to_k , :string
+  end
+end
+`
