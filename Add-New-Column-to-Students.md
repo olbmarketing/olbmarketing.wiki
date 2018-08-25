@@ -57,3 +57,5 @@ end
 - Rearrange Column order in `students.rb`
 - update changes based on previous commit sample 
 - push to production 
+- migrate database change in production
+  - `heroku run rake db:migrate`
